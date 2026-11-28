@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+portfolio_results/
+python_for_tehran_stock/
+.env

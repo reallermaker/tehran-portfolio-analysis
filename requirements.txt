@@ -1,0 +1,15 @@
+finpy-tse==1.2.10
+ipykernel
+Jinja2
+jupyterlab>=4,<5
+matplotlib
+mplfinance
+numpy
+openpyxl>=3.1
+osqp>=1,<2
+pandas>=2.2,<4
+requests
+scipy
+seaborn
+six
+urllib3
